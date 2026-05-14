@@ -1,0 +1,8 @@
+
+# Secrets — never commit these
+.env
+.env.local
+.env.production
+*.pem
+*.key
+secrets.json
